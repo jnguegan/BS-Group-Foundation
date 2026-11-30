@@ -512,7 +512,7 @@
       "zk.calc.owed": "Money owed to you (likely to be repaid)",
       "zk.calc.biz": "Business stock and investments",
       "zk.calc.debt": "Debts due now (deducted)",
-      "zk.calc.start": "Enter today's price per gram and your amounts to see your Zakat.",
+      "zk.calc.start": "Enter your savings and other amounts to see your Zakat.",
       "zk.calc.note": "This calculator is a guide only. For your personal situation, please ask a qualified scholar.",
       "zk.calc.need": "Enter today's price per gram to check the nisab.",
       "zk.calc.below": "Your net qualifying wealth ({t}) is below the nisab ({n}). No Zakat is due.",
@@ -628,6 +628,7 @@
       "footer.legal.transparency": "Transparency",
       "nav_sponsor_child": "Sponsor a Child",
       "nav_sponsor_school": "Sponsor a School",
+      "zk.calc.priceHint": "Pre-filled with an approximate price (November 2026). You can change it.",
     },
 
      
@@ -1121,7 +1122,7 @@
       "zk.calc.owed": "Créances récupérables",
       "zk.calc.biz": "Marchandises et placements",
       "zk.calc.debt": "Dettes exigibles (déduites)",
-      "zk.calc.start": "Saisissez le cours du gramme et vos montants pour calculer votre Zakat.",
+      "zk.calc.start": "Saisissez votre épargne et vos autres montants pour calculer votre Zakat.",
       "zk.calc.note": "Ce calculateur est indicatif. Pour votre situation personnelle, consultez un savant qualifié.",
       "zk.calc.need": "Saisissez le cours du gramme pour vérifier le nissab.",
       "zk.calc.below": "Votre patrimoine net ({t}) est inférieur au nissab ({n}). Aucune Zakat n'est due.",
@@ -1237,6 +1238,7 @@
       "footer.legal.transparency": "Transparence",
       "nav_sponsor_child": "Parrainer un enfant",
       "nav_sponsor_school": "Parrainer une école",
+      "zk.calc.priceHint": "Prérempli avec un cours approximatif (novembre 2026). Vous pouvez le modifier.",
     },
 
     // ============================================================
@@ -1728,7 +1730,7 @@
       "zk.calc.owed": "Dinero que te deben (cobrable)",
       "zk.calc.biz": "Existencias comerciales e inversiones",
       "zk.calc.debt": "Deudas que vencen ahora (se restan)",
-      "zk.calc.start": "Introduce el precio por gramo y tus importes para ver tu Zakat.",
+      "zk.calc.start": "Introduce tus ahorros y otros importes para ver tu Zakat.",
       "zk.calc.note": "Esta calculadora es solo orientativa. Para tu caso concreto, consulta a un erudito cualificado.",
       "zk.calc.need": "Introduce el precio por gramo para comprobar el nisab.",
       "zk.calc.below": "Tu patrimonio neto ({t}) está por debajo del nisab ({n}). No debes Zakat.",
@@ -1844,6 +1846,7 @@
       "footer.legal.transparency": "Transparencia",
       "nav_sponsor_child": "Apadrinar a un niño",
       "nav_sponsor_school": "Patrocinar una escuela",
+      "zk.calc.priceHint": "Rellenado con un precio aproximado (noviembre de 2026). Puedes cambiarlo.",
     },
     ar: {
       // Arabic (right-to-left)
@@ -2054,7 +2057,7 @@
       "zk.calc.owed": "الديون المرجوّ سدادها لك",
       "zk.calc.biz": "عروض التجارة والاستثمارات",
       "zk.calc.debt": "الديون المستحقة الآن (تُخصم)",
-      "zk.calc.start": "أدخل سعر الغرام اليوم ومبالغك لمعرفة زكاتك.",
+      "zk.calc.start": "أدخل مدخراتك والمبالغ الأخرى لمعرفة زكاتك.",
       "zk.calc.note": "هذه الحاسبة للاسترشاد فقط. لحالتك الخاصة، يُرجى سؤال عالم مختص.",
       "zk.calc.need": "أدخل سعر الغرام اليوم للتحقق من بلوغ النصاب.",
       "zk.calc.below": "صافي مالك الخاضع للزكاة ({t}) أقل من النصاب ({n}). لا تجب عليك الزكاة.",
@@ -2217,6 +2220,7 @@
       "zk.form.amount": "المبلغ",
       "zk.form.phone": "رقم الهاتف (اختياري)",
       "zk.form.note": "نرد عليك عبر البريد الإلكتروني من <bdi>info@bsgroupfoundation.org</bdi> ببيانات الدفع.",
+      "zk.calc.priceHint": "تمت تعبئته بسعر تقريبي (نوفمبر 2026). يمكنك تعديله.",
     },
   };
 

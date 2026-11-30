@@ -1476,7 +1476,7 @@ select[name="lang"]{
               <div><label for="zkBasis" data-i18n="zk.calc.basis">Nisab based on</label>
                 <select id="zkBasis"><option value="85" data-i18n="zk.calc.gold">Gold (85 g)</option><option value="595" data-i18n="zk.calc.silver">Silver (595 g)</option></select></div>
             </div>
-            <div><label for="zkPrice" data-i18n="zk.calc.price">Current price per gram (gold or silver)</label><input id="zkPrice" type="number" min="0" step="any" inputmode="decimal"></div>
+            <div><label for="zkPrice" data-i18n="zk.calc.price">Current price per gram (gold or silver)</label><input id="zkPrice" type="number" min="0" step="any" inputmode="decimal"><span class="small" style="display:block;margin-top:4px;" data-i18n="zk.calc.priceHint">Pre-filled with an approximate price (November 2026). You can change it.</span></div>
             <div class="zk-two">
               <div><label for="zkCash" data-i18n="zk.calc.cash">Cash and bank balances</label><input id="zkCash" type="number" min="0" step="any" inputmode="decimal"></div>
               <div><label for="zkMetal" data-i18n="zk.calc.metal">Gold and silver you own (value)</label><input id="zkMetal" type="number" min="0" step="any" inputmode="decimal"></div>
@@ -1486,7 +1486,8 @@ select[name="lang"]{
               <div><label for="zkBiz" data-i18n="zk.calc.biz">Business stock and investments</label><input id="zkBiz" type="number" min="0" step="any" inputmode="decimal"></div>
             </div>
             <div><label for="zkDebt" data-i18n="zk.calc.debt">Debts due now (deducted)</label><input id="zkDebt" type="number" min="0" step="any" inputmode="decimal"></div>
-            <div class="zk-out" id="zkOut" aria-live="polite" data-i18n="zk.calc.start">Enter today's price per gram and your amounts to see your Zakat.</div>
+            <div class="zk-out" id="zkOut" aria-live="polite" data-i18n="zk.calc.start">Enter your savings and other amounts to see your Zakat.</div>
+            <span hidden id="zkTplStart" data-i18n="zk.calc.start">Enter your savings and other amounts to see your Zakat.</span>
             <p class="small" data-i18n="zk.calc.note">This calculator is a guide only. For your personal situation, please ask a qualified scholar.</p>
             <span hidden id="zkTplNeed" data-i18n="zk.calc.need">Enter today's price per gram to check the nisab.</span>
             <span hidden id="zkTplBelow" data-i18n="zk.calc.below">Your net qualifying wealth ({t}) is below the nisab ({n}). No Zakat is due.</span>
@@ -1807,6 +1808,14 @@ select[name="lang"]{
   function n(id){var v=parseFloat(document.getElementById(id).value);return isNaN(v)||v<0?0:v;}
   function f(v,c){try{return new Intl.NumberFormat(document.documentElement.lang||'en',{style:'currency',currency:c,maximumFractionDigits:c==='XAF'?0:2}).format(v);}catch(e){return v.toFixed(2)+' '+c;}}
   function tpl(id){return document.getElementById(id).innerHTML;}
+  /* Approximate prices per gram, November 2026. Update these numbers when prices move. */
+  var ZK_PRICES={gold:{EUR:113,GBP:99,USD:125,XAF:74000},silver:{EUR:1.38,GBP:1.21,USD:1.53,XAF:905}};
+  var zkPriceEdited=false;
+  function zkDefaultPrice(){
+    if(zkPriceEdited) return;
+    var basis=document.getElementById('zkBasis').value==='595'?'silver':'gold',cur=document.getElementById('zkCur').value;
+    document.getElementById('zkPrice').value=ZK_PRICES[basis][cur];
+  }
   var zkLast='';
   function show(o,cls,html){if(cls+html===zkLast)return;zkLast=cls+html;o.className=cls;o.innerHTML=html;}
   function calc(){
@@ -1814,6 +1823,7 @@ select[name="lang"]{
     var tot=n('zkCash')+n('zkMetal')+n('zkOwed')+n('zkBiz')-n('zkDebt'),o=document.getElementById('zkOut');
     o.removeAttribute('data-i18n');
     zkDue=0;
+    if(!(n('zkCash')||n('zkMetal')||n('zkOwed')||n('zkBiz'))){show(o,'zk-out',tpl('zkTplStart'));return;}
     if(!p){show(o,'zk-out',tpl('zkTplNeed'));return;}
     var nis=g*p;
     if(tot<nis){show(o,'zk-out',tpl('zkTplBelow').replace('{n}',f(nis,c)).replace('{t}',f(Math.max(tot,0),c)));return;}
@@ -1822,6 +1832,9 @@ select[name="lang"]{
   }
 
   var root=document.getElementById('zkCalc'); if(!root) return;
+  document.getElementById('zkPrice').addEventListener('input',function(){zkPriceEdited=true;});
+  ['zkCur','zkBasis'].forEach(function(id){document.getElementById(id).addEventListener('change',function(){zkDefaultPrice();});});
+  zkDefaultPrice();
   root.querySelectorAll('input,select').forEach(function(e){e.addEventListener('input',calc);e.addEventListener('change',calc);});
   document.querySelectorAll('select[data-lang-select="bsgf"]').forEach(function(sel){sel.addEventListener('change',function(){setTimeout(function(){zkTitle();zkLast='';if(document.getElementById('zkPrice').value)calc();},0);});});
 })();
