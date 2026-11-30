@@ -560,6 +560,74 @@
       "zk.form.amount": "Amount",
       "zk.form.phone": "Phone (optional)",
       "zk.form.note": "We reply by email from info@bsgroupfoundation.org with our payment details.",
+      // Lines that previously had no translation
+      "child.pricing.patron.title": "Annual Patron",
+      "child.pricing.patron.li1": "Full annual scholarship support",
+      "child.pricing.patron.li2": "Named sponsorship option (optional)",
+      "child.pricing.patron.li3": "Recognition on website (optional)",
+      "child.pricing.patron.li4": "Invitation to foundation events",
+      "child.paymentsNote": "Payments can be monthly or annual. Manual bank donations can be arranged on request.",
+      "school.csr": "Corporate and institutional sponsors can receive CSR/ESG-friendly reporting.",
+      "school.pricing.community.title": "Community Supporter",
+      "school.pricing.community.li1": "Equipment &amp; learning materials",
+      "school.pricing.community.li2": "Website recognition",
+      "school.pricing.community.li3": "Annual report",
+      "school.pricing.partner.title": "Education Partner",
+      "school.pricing.partner.li1": "Classroom support",
+      "school.pricing.partner.li2": "Teacher assistance",
+      "school.pricing.partner.li3": "Annual impact report",
+      "school.pricing.gold.title": "Gold School Sponsor",
+      "school.pricing.gold.li1": "Major project component",
+      "school.pricing.gold.li2": "Brand visibility (optional)",
+      "school.pricing.gold.li3": "Media &amp; PR support",
+      "school.pricing.strategic.title": "Strategic Partner",
+      "school.pricing.strategic.li1": "Full development program",
+      "school.pricing.strategic.li2": "Long-term partnership agreement",
+      "school.pricing.strategic.li3": "CSR/ESG reporting support",
+      "school.tailor": "We can tailor sponsorship to your priorities: education, sport, health, skills and community development.",
+      "events.c4.kicker": "Flagship Event",
+      "events.c4.h3": "Gala de L’Impact 2026",
+      "events.c4.p": "Our inaugural charity gala in Paris bringing together leaders, professional football players, and partners to support global impact initiatives.",
+      "events.c4.cta": "View Event",
+      "forms.fullName.label": "Full name",
+      "forms.email.label": "Email",
+      "involved.form.h3": "Sponsorship interest form",
+      "forms.honey.label": "Don’t fill this out: <input name=\"bot-field\"/>",
+      "forms.fullName.ph": "Your name",
+      "forms.email.ph": "you@email.com",
+      "forms.supportType.label": "I want to support",
+      "forms.supportType.selectOne": "Select one",
+      "forms.supportType.child": "Sponsor a Child",
+      "forms.supportType.school": "Sponsor a School",
+      "forms.supportType.flagship": "Flagship Project (Infrastructure)",
+      "forms.supportType.health": "Health &amp; Wellbeing Program",
+      "forms.supportType.women": "Women Empowerment Program",
+      "forms.supportType.entrepreneurship": "Entrepreneurship Program",
+      "forms.supportType.general": "General Donation",
+      "forms.supportType.corporate": "Corporate / Institutional Partnership",
+      "forms.budget.label": "Budget (optional)",
+      "forms.budget.choose": "Choose",
+      "forms.budget.b1": "€25–€100 / month",
+      "forms.budget.b2": "€250–€1,000",
+      "forms.budget.b3": "€2,500–€10,000",
+      "forms.budget.b4": "€10,000–€25,000",
+      "forms.budget.b5": "€25,000+",
+      "forms.message.label": "Message",
+      "forms.message.ph": "Tell us what you would like to sponsor and any questions you have.",
+      "forms.submit": "Submit",
+      "forms.consent": "By submitting, you agree we can contact you about sponsorship options and project details.",
+      "contact.details.emailLine": "Send us an email to:",
+      "contact.details.or": "or",
+      "contact.form.messagePh": "How can we help?",
+      "footer.about": "Empowering children and communities through education, sport, health, skills development, women empowerment and entrepreneurship — building sustainable futures across Africa and emerging regions.",
+      "footer.legal.title": "Legal",
+      "footer.legal.terms": "Terms of Use",
+      "footer.legal.privacy": "Privacy Policy",
+      "footer.legal.cookies": "Cookie Policy",
+      "footer.legal.disclaimer": "Legal Disclaimer",
+      "footer.legal.transparency": "Transparency",
+      "nav_sponsor_child": "Sponsor a Child",
+      "nav_sponsor_school": "Sponsor a School",
     },
 
      
@@ -1101,6 +1169,74 @@
       "zk.form.amount": "Montant",
       "zk.form.phone": "Téléphone (facultatif)",
       "zk.form.note": "Nous vous répondons par e-mail depuis info@bsgroupfoundation.org avec nos coordonnées de paiement.",
+      // Lines that previously had no translation
+      "child.pricing.patron.title": "Mécène annuel",
+      "child.pricing.patron.li1": "Bourse d'études annuelle complète",
+      "child.pricing.patron.li2": "Option de parrainage nominatif (facultatif)",
+      "child.pricing.patron.li3": "Mention sur le site web (facultatif)",
+      "child.pricing.patron.li4": "Invitation aux événements de la fondation",
+      "child.paymentsNote": "Les paiements peuvent être mensuels ou annuels. Des dons par virement bancaire peuvent être organisés sur demande.",
+      "school.csr": "Les entreprises et institutions partenaires peuvent recevoir des rapports compatibles RSE/ESG.",
+      "school.pricing.community.title": "Soutien communautaire",
+      "school.pricing.community.li1": "Équipement et matériel pédagogique",
+      "school.pricing.community.li2": "Mention sur le site web",
+      "school.pricing.community.li3": "Rapport annuel",
+      "school.pricing.partner.title": "Partenaire éducatif",
+      "school.pricing.partner.li1": "Soutien aux salles de classe",
+      "school.pricing.partner.li2": "Aide aux enseignants",
+      "school.pricing.partner.li3": "Rapport d'impact annuel",
+      "school.pricing.gold.title": "Parrain Or de l'école",
+      "school.pricing.gold.li1": "Composante majeure du projet",
+      "school.pricing.gold.li2": "Visibilité de la marque (facultatif)",
+      "school.pricing.gold.li3": "Soutien médias et relations presse",
+      "school.pricing.strategic.title": "Partenaire stratégique",
+      "school.pricing.strategic.li1": "Programme de développement complet",
+      "school.pricing.strategic.li2": "Accord de partenariat à long terme",
+      "school.pricing.strategic.li3": "Accompagnement pour le reporting RSE/ESG",
+      "school.tailor": "Nous pouvons adapter le parrainage à vos priorités : éducation, sport, santé, compétences et développement communautaire.",
+      "events.c4.kicker": "Événement phare",
+      "events.c4.h3": "Gala de L’Impact 2026",
+      "events.c4.p": "Notre premier gala caritatif à Paris, réunissant dirigeants, footballeurs professionnels et partenaires pour soutenir des initiatives à impact mondial.",
+      "events.c4.cta": "Voir l'événement",
+      "forms.fullName.label": "Nom complet",
+      "forms.email.label": "E-mail",
+      "involved.form.h3": "Formulaire d'intérêt pour le parrainage",
+      "forms.honey.label": "Ne pas remplir : <input name=\"bot-field\"/>",
+      "forms.fullName.ph": "Votre nom",
+      "forms.email.ph": "vous@email.com",
+      "forms.supportType.label": "Je souhaite soutenir",
+      "forms.supportType.selectOne": "Choisissez une option",
+      "forms.supportType.child": "Parrainer un enfant",
+      "forms.supportType.school": "Parrainer une école",
+      "forms.supportType.flagship": "Projet phare (infrastructures)",
+      "forms.supportType.health": "Programme santé et bien-être",
+      "forms.supportType.women": "Programme d'autonomisation des femmes",
+      "forms.supportType.entrepreneurship": "Programme d'entrepreneuriat",
+      "forms.supportType.general": "Don général",
+      "forms.supportType.corporate": "Partenariat entreprise / institution",
+      "forms.budget.label": "Budget (facultatif)",
+      "forms.budget.choose": "Choisir",
+      "forms.budget.b1": "25–100 € / mois",
+      "forms.budget.b2": "250–1 000 €",
+      "forms.budget.b3": "2 500–10 000 €",
+      "forms.budget.b4": "10 000–25 000 €",
+      "forms.budget.b5": "25 000 € et plus",
+      "forms.message.label": "Message",
+      "forms.message.ph": "Dites-nous ce que vous souhaitez parrainer et posez-nous vos questions.",
+      "forms.submit": "Envoyer",
+      "forms.consent": "En envoyant ce formulaire, vous acceptez que nous vous contactions au sujet des options de parrainage et des projets.",
+      "contact.details.emailLine": "Écrivez-nous à :",
+      "contact.details.or": "ou",
+      "contact.form.messagePh": "Comment pouvons-nous vous aider ?",
+      "footer.about": "Autonomiser les enfants et les communautés par l'éducation, le sport, la santé, le développement des compétences, l'autonomisation des femmes et l'entrepreneuriat, pour bâtir un avenir durable en Afrique et dans les régions émergentes.",
+      "footer.legal.title": "Mentions légales",
+      "footer.legal.terms": "Conditions d'utilisation",
+      "footer.legal.privacy": "Politique de confidentialité",
+      "footer.legal.cookies": "Politique relative aux cookies",
+      "footer.legal.disclaimer": "Avertissement juridique",
+      "footer.legal.transparency": "Transparence",
+      "nav_sponsor_child": "Parrainer un enfant",
+      "nav_sponsor_school": "Parrainer une école",
     },
 
     // ============================================================
@@ -1640,6 +1776,74 @@
       "zk.form.amount": "Importe",
       "zk.form.phone": "Teléfono (opcional)",
       "zk.form.note": "Te respondemos por correo electrónico desde info@bsgroupfoundation.org con nuestros datos de pago.",
+      // Lines that previously had no translation
+      "child.pricing.patron.title": "Mecenas anual",
+      "child.pricing.patron.li1": "Beca anual completa",
+      "child.pricing.patron.li2": "Opción de padrinazgo con nombre (opcional)",
+      "child.pricing.patron.li3": "Reconocimiento en el sitio web (opcional)",
+      "child.pricing.patron.li4": "Invitación a los eventos de la fundación",
+      "child.paymentsNote": "Los pagos pueden ser mensuales o anuales. Las donaciones por transferencia bancaria pueden organizarse bajo petición.",
+      "school.csr": "Las empresas e instituciones patrocinadoras pueden recibir informes compatibles con RSC/ESG.",
+      "school.pricing.community.title": "Apoyo comunitario",
+      "school.pricing.community.li1": "Equipamiento y material didáctico",
+      "school.pricing.community.li2": "Reconocimiento en el sitio web",
+      "school.pricing.community.li3": "Informe anual",
+      "school.pricing.partner.title": "Socio educativo",
+      "school.pricing.partner.li1": "Apoyo a las aulas",
+      "school.pricing.partner.li2": "Ayuda al profesorado",
+      "school.pricing.partner.li3": "Informe anual de impacto",
+      "school.pricing.gold.title": "Patrocinador Oro de la escuela",
+      "school.pricing.gold.li1": "Componente principal del proyecto",
+      "school.pricing.gold.li2": "Visibilidad de marca (opcional)",
+      "school.pricing.gold.li3": "Apoyo en medios y relaciones públicas",
+      "school.pricing.strategic.title": "Socio estratégico",
+      "school.pricing.strategic.li1": "Programa de desarrollo completo",
+      "school.pricing.strategic.li2": "Acuerdo de colaboración a largo plazo",
+      "school.pricing.strategic.li3": "Apoyo en informes RSC/ESG",
+      "school.tailor": "Podemos adaptar el patrocinio a tus prioridades: educación, deporte, salud, competencias y desarrollo comunitario.",
+      "events.c4.kicker": "Evento principal",
+      "events.c4.h3": "Gala de L’Impact 2026",
+      "events.c4.p": "Nuestra primera gala benéfica en París, que reúne a líderes, futbolistas profesionales y socios para apoyar iniciativas de impacto global.",
+      "events.c4.cta": "Ver evento",
+      "forms.fullName.label": "Nombre completo",
+      "forms.email.label": "Correo electrónico",
+      "involved.form.h3": "Formulario de interés en patrocinio",
+      "forms.honey.label": "No rellenar: <input name=\"bot-field\"/>",
+      "forms.fullName.ph": "Tu nombre",
+      "forms.email.ph": "tu@email.com",
+      "forms.supportType.label": "Quiero apoyar",
+      "forms.supportType.selectOne": "Elige una opción",
+      "forms.supportType.child": "Apadrinar a un niño",
+      "forms.supportType.school": "Patrocinar una escuela",
+      "forms.supportType.flagship": "Proyecto principal (infraestructura)",
+      "forms.supportType.health": "Programa de salud y bienestar",
+      "forms.supportType.women": "Programa de empoderamiento de la mujer",
+      "forms.supportType.entrepreneurship": "Programa de emprendimiento",
+      "forms.supportType.general": "Donación general",
+      "forms.supportType.corporate": "Colaboración con empresa / institución",
+      "forms.budget.label": "Presupuesto (opcional)",
+      "forms.budget.choose": "Elegir",
+      "forms.budget.b1": "25–100 € / mes",
+      "forms.budget.b2": "250–1.000 €",
+      "forms.budget.b3": "2.500–10.000 €",
+      "forms.budget.b4": "10.000–25.000 €",
+      "forms.budget.b5": "Más de 25.000 €",
+      "forms.message.label": "Mensaje",
+      "forms.message.ph": "Cuéntanos qué te gustaría patrocinar y cualquier duda que tengas.",
+      "forms.submit": "Enviar",
+      "forms.consent": "Al enviar este formulario, aceptas que te contactemos sobre opciones de patrocinio y detalles de los proyectos.",
+      "contact.details.emailLine": "Escríbenos a:",
+      "contact.details.or": "o",
+      "contact.form.messagePh": "¿Cómo podemos ayudarte?",
+      "footer.about": "Empoderamos a niños y comunidades a través de la educación, el deporte, la salud, el desarrollo de competencias, el empoderamiento de la mujer y el emprendimiento, construyendo futuros sostenibles en África y en regiones emergentes.",
+      "footer.legal.title": "Legal",
+      "footer.legal.terms": "Condiciones de uso",
+      "footer.legal.privacy": "Política de privacidad",
+      "footer.legal.cookies": "Política de cookies",
+      "footer.legal.disclaimer": "Aviso legal",
+      "footer.legal.transparency": "Transparencia",
+      "nav_sponsor_child": "Apadrinar a un niño",
+      "nav_sponsor_school": "Patrocinar una escuela",
     },
     ar: {
       // Arabic (right-to-left)
@@ -2038,8 +2242,15 @@
     return null;
   }
 
+  // Remember each element's original (English) text the first time we see it,
+  // so a line with no translation for the chosen language falls back to English
+  // instead of keeping whatever language was shown before.
+  const originalText = new WeakMap();
+  const originalPh = new WeakMap();
+  const originalAria = new WeakMap();
+
   function applyTranslations(lang) {
-    // Set <html lang="">
+    // Set <html lang=""> and text direction
     try {
       document.documentElement.lang = lang;
       document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
@@ -2047,25 +2258,29 @@
 
     // Translate text nodes
     document.querySelectorAll("[data-i18n]").forEach((el) => {
+      if (!originalText.has(el)) originalText.set(el, el.innerHTML);
       const key = el.getAttribute("data-i18n");
       const value = t(lang, key);
-      if (value != null) el.innerHTML = value;
+      el.innerHTML = value != null ? value : originalText.get(el);
     });
 
-    // Translate placeholders if you use data-i18n-placeholder
+    // Translate placeholders
     document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
+      if (!originalPh.has(el)) originalPh.set(el, el.getAttribute("placeholder") || "");
       const key = el.getAttribute("data-i18n-placeholder");
       const value = t(lang, key);
-      if (value != null) el.setAttribute("placeholder", value);
+      el.setAttribute("placeholder", value != null ? value : originalPh.get(el));
     });
 
-    // Translate aria-labels if you use data-i18n-aria
+    // Translate aria-labels
     document.querySelectorAll("[data-i18n-aria]").forEach((el) => {
+      if (!originalAria.has(el)) originalAria.set(el, el.getAttribute("aria-label") || "");
       const key = el.getAttribute("data-i18n-aria");
       const value = t(lang, key);
-      if (value != null) el.setAttribute("aria-label", value);
+      el.setAttribute("aria-label", value != null ? value : originalAria.get(el));
     });
   }
+
 
   function syncLanguageSelects(lang) {
     document.querySelectorAll('select[data-lang-select="bsgf"]').forEach((sel) => {
