@@ -827,6 +827,12 @@ select[name="lang"]{
     #zakat .grid.cols-4{grid-template-columns:repeat(4,1fr)}
     #zakat .zk-ico{font-size:26px}
     #zakat .zk-band{margin-top:14px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    #zakat .zk-give{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+    #zakat .zk-form{display:grid;gap:10px;margin:0}
+    #zakat .zk-form label{font-size:13px;font-weight:700;display:block;margin-bottom:4px}
+    #zakat .zk-form input,#zakat .zk-form select{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:12px;font:inherit;background:#fff}
+    #zakat .zk-out .btn{margin-top:10px}
+    @media (max-width: 900px){ #zakat .zk-give{grid-template-columns:1fr} }
     #zakat .zk-steps{counter-reset:s;list-style:none;padding:0;margin:10px 0 0;display:grid;gap:10px}
     #zakat .zk-steps li{counter-increment:s;position:relative;padding-left:42px;color:var(--muted);font-size:14px}
     #zakat .zk-steps li:before{content:counter(s);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:var(--brand);color:#fff;font-weight:800;display:grid;place-items:center;font-size:13px}
@@ -1457,7 +1463,7 @@ select[name="lang"]{
             <b data-i18n="zk.policy.h">Our 100% Zakat policy</b>
             <span class="small" data-i18n="zk.policy.p">Zakat donations are kept in a separate fund and passed in full to eligible recipients: poor and needy families, food support, and school fees for children from poor families, including orphans. No running costs are taken from Zakat.</span>
           </div>
-          <a class="btn green" href="#sponsorship" data-zk-type="zakat" data-i18n="zk.zakat.btn">Give your Zakat</a>
+          <a class="btn green" href="#zkForm" data-zk-type="zakat" data-i18n="zk.zakat.btn">Give your Zakat</a>
         </div>
 
         <div class="card">
@@ -1485,6 +1491,7 @@ select[name="lang"]{
             <span hidden id="zkTplNeed" data-i18n="zk.calc.need">Enter today's price per gram to check the nisab.</span>
             <span hidden id="zkTplBelow" data-i18n="zk.calc.below">Your net qualifying wealth ({t}) is below the nisab ({n}). No Zakat is due.</span>
             <span hidden id="zkTplDue" data-i18n="zk.calc.due">Your Zakat due: {z}Net qualifying wealth {t} · nisab {n}</span>
+            <span hidden id="zkTplGive" data-i18n="zk.calc.giveAmt">Give this amount</span>
           </div>
         </div>
       </div>
@@ -1497,33 +1504,66 @@ select[name="lang"]{
         <div class="card"><div class="zk-ico">🎓</div><h3 data-i18n="zk.sj3.h">A child's education</h3><p class="small" data-i18n="zk.sj3.p">Cover school fees, books and uniforms for a child in need.</p></div>
         <div class="card"><div class="zk-ico">🛠</div><h3 data-i18n="zk.sj4.h">Skills for work</h3><p class="small" data-i18n="zk.sj4.p">Equip training in carpentry, mechanics, plumbing, electrical and digital skills.</p></div>
       </div>
-      <div style="margin-top:12px;"><a class="btn primary" href="#sponsorship" data-zk-type="sadaqah" data-i18n="zk.sj.btn">Give Sadaqah</a></div>
+      <div style="margin-top:12px;"><a class="btn primary" href="#zkForm" data-zk-type="sadaqah" data-i18n="zk.sj.btn">Give Sadaqah</a></div>
 
       <div class="zk-band">
         <div class="card">
           <div class="kicker" data-i18n="zk.fitr.kicker">Ramadan</div>
           <h3 data-i18n="zk.fitr.h3">Zakat al-Fitr</h3>
           <p data-i18n="zk.fitr.p">Pay your Zakat al-Fitr during Ramadan, before the Eid prayer. We distribute it as food support to families in need before Eid.</p>
-          <a class="btn green" href="#sponsorship" data-zk-type="fitr" data-i18n="zk.fitr.btn">Give Zakat al-Fitr</a>
+          <a class="btn green" href="#zkForm" data-zk-type="fitr" data-i18n="zk.fitr.btn">Give Zakat al-Fitr</a>
         </div>
         <div class="card">
           <div class="kicker" data-i18n="zk.qb.kicker">Eid al-Adha</div>
           <h3 data-i18n="zk.qb.h3">Qurbani (Udhiyah)</h3>
           <p data-i18n="zk.qb.p">Give your Qurbani through the Foundation. We arrange the animals locally and distribute the meat to families in need at Eid al-Adha.</p>
-          <a class="btn green" href="#sponsorship" data-zk-type="qurbani" data-i18n="zk.qb.btn">Give your Qurbani</a>
+          <a class="btn green" href="#zkForm" data-zk-type="qurbani" data-i18n="zk.qb.btn">Give your Qurbani</a>
         </div>
       </div>
 
-      <div class="card" style="margin-top:14px;">
-        <div class="kicker" data-i18n="zk.give.kicker">How to give</div>
-        <h3 data-i18n="zk.give.h3">Request our payment details</h3>
-        <p class="small" data-i18n="zk.give.p">To protect the privacy of our team, we share our payment details on request.</p>
-        <ol class="zk-steps">
-          <li><b data-i18n="zk.give.s1h">Request the details</b><span data-i18n="zk.give.s1">Fill in the form below, choose the type of gift (Zakat, Sadaqah, Zakat al-Fitr or Qurbani) and tick the box to receive our payment details.</span></li>
-          <li><b data-i18n="zk.give.s2h">We reply to you</b><span data-i18n="zk.give.s2">We send you our payment details directly.</span></li>
-          <li><b data-i18n="zk.give.s3h">Send your gift</b><span data-i18n="zk.give.s3">Because you told us the type of gift, we can keep Zakat separate and allocate every gift as you intended.</span></li>
-        </ol>
-        <div style="margin-top:12px;"><a class="btn primary" href="#sponsorship" data-zk-request="1" data-i18n="zk.give.btn">Request payment details</a></div>
+      <div class="card" id="zkForm" style="margin-top:14px;">
+        <div class="zk-give">
+          <div>
+            <div class="kicker" data-i18n="zk.give.kicker">How to give</div>
+            <h3 id="zkFormTitle" data-i18n="zk.form.t.zakat">Zakat donation</h3>
+            <p class="small" data-i18n="zk.give.p">To protect the privacy of our team, we share our payment details on request.</p>
+            <ol class="zk-steps">
+              <li><b data-i18n="zk.give.s1h">Request the details</b><span data-i18n="zk.give.s1">Fill in this short form with your type of gift and amount.</span></li>
+              <li><b data-i18n="zk.give.s2h">We reply to you</b><span data-i18n="zk.give.s2">We send you our payment details directly.</span></li>
+              <li><b data-i18n="zk.give.s3h">Send your gift</b><span data-i18n="zk.give.s3">Because you told us the type of gift, we can keep Zakat separate and allocate every gift as you intended.</span></li>
+            </ol>
+          </div>
+          <form name="zakat-donation" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="zk-form">
+            <input type="hidden" name="form-name" value="zakat-donation" />
+            <input type="hidden" name="send_payment_details" value="yes" />
+            <p hidden><label>Don’t fill this out: <input name="bot-field" /></label></p>
+            <div>
+              <label for="zkType" data-i18n="zk.form.type">Type of gift</label>
+              <select id="zkType" name="gift_type" required>
+                <option value="zakat" data-i18n="forms.supportType.zakat">Zakat</option>
+                <option value="sadaqah" data-i18n="forms.supportType.sadaqah">Sadaqah</option>
+                <option value="fitr" data-i18n="forms.supportType.fitr">Zakat al-Fitr</option>
+                <option value="qurbani" data-i18n="forms.supportType.qurbani">Qurbani</option>
+              </select>
+            </div>
+            <div class="zk-two">
+              <div><label for="zkAmount" data-i18n="zk.form.amount">Amount</label><input id="zkAmount" name="amount" type="number" min="0" step="any" inputmode="decimal" required /></div>
+              <div><label for="zkFormCur" data-i18n="zk.calc.cur">Currency</label>
+                <select id="zkFormCur" name="currency"><option>EUR</option><option>GBP</option><option>USD</option><option>XAF</option></select></div>
+            </div>
+            <div class="zk-two">
+              <div><label for="zkName" data-i18n="forms.fullName.label">Full name</label><input id="zkName" name="name" type="text" required /></div>
+              <div><label for="zkEmail" data-i18n="forms.email.label">Email</label><input id="zkEmail" name="email" type="email" required dir="ltr" /></div>
+            </div>
+            <div><label for="zkPhone" data-i18n="zk.form.phone">Phone (optional)</label><input id="zkPhone" name="phone" type="tel" dir="ltr" /></div>
+            <button class="btn green" type="submit" data-i18n="zk.give.btn">Request payment details</button>
+            <p class="small" data-i18n="zk.form.note">We reply by email from info@bsgroupfoundation.org with our payment details.</p>
+            <span hidden id="zkT_zakat" data-i18n="zk.form.t.zakat">Zakat donation</span>
+            <span hidden id="zkT_sadaqah" data-i18n="zk.form.t.sadaqah">Sadaqah donation</span>
+            <span hidden id="zkT_fitr" data-i18n="zk.form.t.fitr">Zakat al-Fitr donation</span>
+            <span hidden id="zkT_qurbani" data-i18n="zk.form.t.qurbani">Qurbani donation</span>
+          </form>
+        </div>
       </div>
     </div>
   </section>
@@ -1583,10 +1623,6 @@ select[name="lang"]{
                   <option value="health" data-i18n="forms.supportType.health">Health & Wellbeing Program</option>
                   <option value="women" data-i18n="forms.supportType.women">Women Empowerment Program</option>
                   <option value="entrepreneurship" data-i18n="forms.supportType.entrepreneurship">Entrepreneurship Program</option>
-                  <option value="zakat" data-i18n="forms.supportType.zakat">Zakat</option>
-                  <option value="sadaqah" data-i18n="forms.supportType.sadaqah">Sadaqah</option>
-                  <option value="fitr" data-i18n="forms.supportType.fitr">Zakat al-Fitr</option>
-                  <option value="qurbani" data-i18n="forms.supportType.qurbani">Qurbani</option>
                   <option value="general" data-i18n="forms.supportType.general">General Donation</option>
                   <option value="corporate" data-i18n="forms.supportType.corporate">Corporate / Institutional Partnership</option>
                 </select>
@@ -1760,23 +1796,35 @@ select[name="lang"]{
 <script>
 /* Zakat & Sadaqah: give buttons + calculator */
 (function(){
-  document.querySelectorAll('[data-zk-type]').forEach(function(a){a.addEventListener('click',function(){var s=document.getElementById('type');if(s)s.value=a.getAttribute('data-zk-type');var c=document.getElementById('zkWantPay');if(c)c.checked=true;});});
-  document.querySelectorAll('[data-zk-request]').forEach(function(a){a.addEventListener('click',function(){var c=document.getElementById('zkWantPay');if(c)c.checked=true;});});
+  function zkTitle(){var t=document.getElementById('zkType').value,src=document.getElementById('zkT_'+t),h=document.getElementById('zkFormTitle');if(src&&h){h.innerHTML=src.innerHTML;h.setAttribute('data-i18n','zk.form.t.'+t);}}
+  function zkPick(type){var s=document.getElementById('zkType');if(s){s.value=type;zkTitle();}}
+  document.getElementById('zkType').addEventListener('change',zkTitle);
+  document.querySelectorAll('[data-zk-type]').forEach(function(a){a.addEventListener('click',function(){zkPick(a.getAttribute('data-zk-type'));});});
+  var zkDue=0;
+  document.getElementById('zkOut').addEventListener('click',function(e){var b=e.target.closest('#zkGiveAmt');if(!b)return;
+    zkPick('zakat');document.getElementById('zkAmount').value=zkDue.toFixed(document.getElementById('zkCur').value==='XAF'?0:2);
+    document.getElementById('zkFormCur').value=document.getElementById('zkCur').value;
+    setTimeout(function(){var n=document.getElementById('zkName');if(n)n.focus({preventScroll:true});},400);});
   function n(id){var v=parseFloat(document.getElementById(id).value);return isNaN(v)||v<0?0:v;}
   function f(v,c){try{return new Intl.NumberFormat(document.documentElement.lang||'en',{style:'currency',currency:c,maximumFractionDigits:c==='XAF'?0:2}).format(v);}catch(e){return v.toFixed(2)+' '+c;}}
   function tpl(id){return document.getElementById(id).innerHTML;}
+  var zkLast='';
+  function show(o,cls,html){if(cls+html===zkLast)return;zkLast=cls+html;o.className=cls;o.innerHTML=html;}
   function calc(){
     var c=document.getElementById('zkCur').value,g=parseFloat(document.getElementById('zkBasis').value),p=n('zkPrice');
     var tot=n('zkCash')+n('zkMetal')+n('zkOwed')+n('zkBiz')-n('zkDebt'),o=document.getElementById('zkOut');
     o.removeAttribute('data-i18n');
-    if(!p){o.className='zk-out';o.innerHTML=tpl('zkTplNeed');return;}
+    zkDue=0;
+    if(!p){show(o,'zk-out',tpl('zkTplNeed'));return;}
     var nis=g*p;
-    if(tot<nis){o.className='zk-out';o.innerHTML=tpl('zkTplBelow').replace('{n}',f(nis,c)).replace('{t}',f(Math.max(tot,0),c));return;}
-    o.className='zk-out due';o.innerHTML=tpl('zkTplDue').replace('{z}','<strong>'+f(tot*0.025,c)+'</strong>').replace('{t}',f(tot,c)).replace('{n}',f(nis,c));
+    if(tot<nis){show(o,'zk-out',tpl('zkTplBelow').replace('{n}',f(nis,c)).replace('{t}',f(Math.max(tot,0),c)));return;}
+    zkDue=tot*0.025;
+    show(o,'zk-out due',tpl('zkTplDue').replace('{z}','<strong>'+f(zkDue,c)+'</strong>').replace('{t}',f(tot,c)).replace('{n}',f(nis,c))+'<br><a class="btn green" id="zkGiveAmt" href="#zkForm">'+tpl('zkTplGive')+'</a>');
   }
+
   var root=document.getElementById('zkCalc'); if(!root) return;
   root.querySelectorAll('input,select').forEach(function(e){e.addEventListener('input',calc);e.addEventListener('change',calc);});
-  document.querySelectorAll('select[data-lang-select="bsgf"]').forEach(function(sel){sel.addEventListener('change',function(){setTimeout(function(){if(document.getElementById('zkPrice').value)calc();},0);});});
+  document.querySelectorAll('select[data-lang-select="bsgf"]').forEach(function(sel){sel.addEventListener('change',function(){setTimeout(function(){zkTitle();zkLast='';if(document.getElementById('zkPrice').value)calc();},0);});});
 })();
 </script>
 </body>
