@@ -222,6 +222,12 @@
       .menu{display:none}
       .menuToggle{display:inline-flex}
     }
+    /* Phones: let the header wrap so nothing goes off-screen */
+    @media (max-width: 640px){
+      .nav-inner{flex-wrap:wrap}
+      .brand{min-width:0}
+      .nav-cta{flex-wrap:wrap;width:100%;justify-content:flex-end}
+    }
 .brand img{
   height: 72px;
 }
@@ -241,7 +247,7 @@
           <img src="logo.png" alt="BS Group Foundation Logo" />
           <div>
             <div class="name">BS Group Foundation</div>
-            <div class="tag">Education • Sport • Health • Skills • Opportunity</div>
+            <div class="tag" data-i18n="brand.tag">Education • Sport • Health • Skills • Opportunity</div>
           </div>
         </a>
 
@@ -261,6 +267,7 @@
             <option value="en">EN</option>
             <option value="fr">FR</option>
             <option value="es">ES</option>
+            <option value="ar">AR</option>
           </select>
 
           <a class="btn ghost" href="index.html#sponsorship" data-i18n="btn_get_involved">Get Involved</a>
@@ -285,6 +292,7 @@
             <option value="en">EN</option>
             <option value="fr">FR</option>
             <option value="es">ES</option>
+            <option value="ar">AR</option>
           </select>
 
           <a class="btn ghost" href="index.html#sponsorship" data-i18n="btn_get_involved">Get Involved</a>
